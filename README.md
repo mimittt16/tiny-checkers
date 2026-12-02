@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/mimittt16/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/mimittt16/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-A 4 KB Python checkers engine for the make.fun tiny-checkers-01-run-20261201 bounty: bitboard move generation, negamax with alpha-beta search, capture quiescence and piece-square evaluation — about 1,144 Elo on the practice gauntlet (trials 0–5).
+A 4 KB Python checkers engine for the make.fun tiny-checkers-01-run-20261201 bounty: bitboard move generation, negamax with alpha-beta search, transposition table, PVS, killer/history ordering, capture quiescence and piece-square evaluation — about 1,240 Elo on the practice gauntlet (trials 0–5).
 
 ## Run it
 
